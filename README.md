@@ -4,7 +4,7 @@
 
 ## 🎥 Sentinel Demo
 
-[![Sentinel Demo Video](./frontend/WhatsApp%20Image%202026-04-11%20at%203.05.12%20PM.jpeg)](https://youtu.be/OUSeO34ztnE)
+[![Sentinel Demo Video](./frontend/public/sentinel.png)](https://youtu.be/OUSeO34ztnE)
 
 ▶️ **[Watch Demo Video on Youtube](https://youtu.be/OUSeO34ztnE)**
 
