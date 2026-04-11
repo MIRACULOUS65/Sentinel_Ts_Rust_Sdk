@@ -2,6 +2,13 @@
 
 > **Decentrallized "Credit Score" and Fraud Prevention Layer for the Stellar Network**
 
+## 🎥 Sentinel Demo
+
+[![Sentinel Demo Video](./frontend/WhatsApp%20Image%202026-04-11%20at%203.05.12%20PM.jpeg)](https://youtu.be/OUSeO34ztnE)
+
+▶️ **[Watch Demo Video on Youtube](https://youtu.be/OUSeO34ztnE)**
+
+
 Sentinel connects **Off-Chain AI** with **On-Chain Enforcement**, enabling smart contracts to assess wallet risk in real-time using Soroban.
 
 ---
